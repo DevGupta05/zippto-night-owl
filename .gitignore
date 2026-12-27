@@ -1,0 +1,5 @@
+data/*.csv
+data/cost_sheet.json
+!data/experiment_*.csv
+data/experiment_assignment.csv
+!data/forecast.csv
